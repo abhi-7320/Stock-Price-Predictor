@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockPulse | AI Stock Predictor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <div class="logo">
+                <span class="pulse-icon">📈</span>
+                <h1>Stock<span>Pulse</span></h1>
+            </div>
+            <p class="tagline">Intelligent stock forecasting powered by Linear Regression</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="tickerInput" placeholder="Enter Ticker (e.g. AAPL, TSLA, BTC-USD)" autocomplete="off" list="tickerList">
+                <datalist id="tickerList">
+                    <!-- Options will be populated via JavaScript -->
+                </datalist>
+                <button id="predictBtn">Predict Now</button>
+            </div>
+            <div id="errorMessage" class="error-hidden">Invalid ticker symbol. Please try again.</div>
+        </section>
+
+        <section id="results" class="results-hidden">
+            <div class="dashboard">
+                <div class="stats-grid">
+                    <div class="stat-card glass">
+                        <h3>Stock</h3>
+                        <p id="resTicker">---</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3>Current Price</h3>
+                        <p id="resCurrent">$0.00</p>
+                    </div>
+                    <div class="stat-card glass prediction-card">
+                        <h3>Next Day Prediction</h3>
+                        <p id="resPredicted">$0.00</p>
+                        <span id="resTrend" class="trend-indicator">---</span>
+                    </div>
+                </div>
+
+                <div class="chart-container glass">
+                    <div class="chart-header">
+                        <h2>Price History & Forecast</h2>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="line history"></span> History</span>
+                            <span class="legend-item"><span class="line forecast"></span> Forecast</span>
+                        </div>
+                    </div>
+                    <canvas id="stockChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="loading-overlay hidden" id="loader">
+            <div class="spinner"></div>
+            <p>Analyzing market trends...</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
