@@ -337,9 +337,9 @@ in the Software without restriction...
 
 ## 👨‍💻 Author
 
-**Abhishek**  
+**Priyanshu Kumar**  
 GitHub: [@abhi-7320](https://github.com/abhi-7320)  
-Email: your.email@example.com
+Email: priyanshu04012007@gmail.com
 
 ---
 
@@ -368,9 +368,9 @@ If you found this project helpful, please:
 ## 📞 Support & Contact
 
 Have questions or need help?
-- 📧 Email: your.email@example.com
+- 📧 Email: priyanshu04012007@gmail.com
 - 💬 Open an issue on GitHub
-- 🐦 Twitter: [@YourHandle](https://twitter.com)
+
 
 ---
 
